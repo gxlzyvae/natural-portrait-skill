@@ -1,8 +1,9 @@
 # Style Presets / 风格预设库，11 versions
 
 Optional presets only. Do not apply a preset by default.
-No preset is the default. When the user does not name a preset, clothing is supplied by the user at use time as [top], [bottom], [shoes], and the hand pose defaults to hands in pockets or resting chin on hand.
-When the user names a preset by name or number, apply that preset as a whole set: clothing + hand + pose + expression + scene, light and device. Do not mix presets unless the user asks.
+No preset is the default. When the user does not name a preset, clothing is supplied by the user at use time as [top], [bottom], [shoes], or, if the user gives no clothing, picked at random from references/random-defaults.md, C-F01 to C-F33 for women, C-M01 to C-M23 for men. The hand pose defaults to hands in pockets or resting chin on hand.
+When the user names a preset by name or number, apply only its clothing, hand pose, pose and expression. Do not mix presets unless the user asks.
+Precedence rule: a preset does not lock scene, device or light. If the user gives a scene, device or light, use theirs. If the user gives no scene, device or light, random-pick them from references/random-defaults.md, do not use the preset's scene, light or device. Tell the user which scene, device and clothing were picked.
 Finger check still applies to every preset. Current image models handle fingers much better than before, so hand risk below is lower than the old safe-only rule; classical props that touch fingers remain the highest risk.
 
 ## 1. Professional Model / 专业模特
@@ -82,7 +83,7 @@ Finger check still applies to every preset. Current image models handle fingers 
 - Pose / 造型：turning back to look / sitting by a cafe window, body slightly sideways, clean and bright 站着回眸 / 坐在咖啡馆窗边，身体微微侧向镜头，干净明亮
 - Expression / 表情：soft smile, eyes curved, closed-mouth or slightly showing teeth 浅笑，眼睛弯弯，不露齿或微露齿
 - Scene, light, device / 场景光线设备：cafe, Seoul street, white room, soft window light / natural light, 50mm 咖啡馆、首尔街头、白色房间，柔和窗光 / 自然光，50mm
-- Imperfection / 不完美：light 轻度，skin clean but keep pores and stray strands 皮肤干净但保留毛孔和碎发
+- Imperfection / 不完美：light 轻度，skin clean but keep pores and a hair texture cue that matches the hairstyle 皮肤干净但保留毛孔和跟发型匹配的发丝质感
 - Hand risk / 手部风险：low to medium 低到中，捧杯和比心要查手指数量
 
 ## 9. Japanese Style / 日系风格

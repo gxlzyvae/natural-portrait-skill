@@ -7,7 +7,7 @@ Scope: static portraits only. Keep device matched to lens. List only each phone 
 - Canon EOS R5 / R6: shallow depth of field, soft bokeh, rich skin tones. Best for studio and formal portraits.
 - Nikon Z8 / Z6III: clear detail, faithful color. Best for formal and outdoor portraits.
 - Sony A7 IV / A7R V: high resolution, strong autofocus. Best for detailed portraits.
-- Fujifilm X100V / GFX100: film-like color, soft highlights. Best for daily and artistic portraits.
+- Fujifilm GFX100: film-like color, soft highlights. Best for daily and artistic portraits.
 - Leica Q3 / M11: natural color, strong contrast. Best for street and documentary portraits.
 
 Lenses to pair with cameras:

@@ -13,7 +13,7 @@
 
 - Skin / 皮肤：visible pores and uneven tone? Reject porcelain skin.
 - Eyes / 眼睛：highlights not identical in both eyes? Reject identical highlights and overly white eyes.
-- Hair / 头发：stray strands and texture? Reject overly smooth hair with no texture.
+- Hair / 头发：texture that matches the hairstyle, HT-01 to HT-08? Reject overly smooth hair with no texture, and reject the wrong texture, for example stray strands on a neat updo or a hime cut.
 - Face symmetry / 脸对称：slight asymmetry? Reject perfect symmetry.
 - Ears / 耳朵：no deformation, earrings symmetric? Reject deformed ears.
 - Light / 光线：one side brighter than the other, with direction and falloff, matching the environment? Reject flat studio light.

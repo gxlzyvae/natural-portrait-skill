@@ -34,15 +34,15 @@ Use these five dimensions first. They are the main de-AI cues. Negative cues are
 
 ### 5. Environment interaction / 环境互动真实
 
-- Hair blown by wind with a few stray strands, clothing falls naturally with gravity, background has depth, the light direction on the person matches the environment.
-- 头发被风吹乱几根、衣服受重力自然下垂、背景有景深虚实、人物身上的光方向和环境一致。不是背景杂乱，是人物真的站在那个环境里。
+- Hair moves with wind and gravity in a way that matches the hairstyle, for example wind-blown loose strands for loose hair, a neat updo stays neat. Clothing falls naturally with gravity, background has depth, the light direction on the person matches the environment.
+- 头发随风和重力动的方式要跟发型匹配，比如披发可以风吹散发，盘发就要保持整齐；衣服受重力自然下垂、背景有景深虚实、人物身上的光方向和环境一致。不是背景杂乱，是人物真的站在那个环境里。
 
 ## Dosage / 剂量
 
 ### Light / 轻度，1 to 2 cues, positive only
 
-Examples: visible pores 毛孔, a few stray strands 几根碎发; or visible pores + one side brighter than the other.
-例子：可见毛孔 + 几根碎发；或可见毛孔 + 一侧光稍亮。
+Examples: visible pores 毛孔 + a hair texture cue that matches the hairstyle, HT-01 to HT-08 in references/hairstyle-library.md; or visible pores + one side brighter than the other. Do not use a few stray strands as the hair cue for every image.
+例子：可见毛孔 + 跟发型匹配的发丝质感，见 hairstyle-library.md 的 HT-01 到 HT-08；或可见毛孔 + 一侧光稍亮。不要每张图都用几根碎发当头发提示。
 Benefits: safest, face stays clean, suitable for formal and studio portraits, lowest failure rate.
 Risks: weakest de-AI effect, strong models may smooth it away, may need several tries.
 Use for: formal, studio, light luxury.
@@ -50,8 +50,8 @@ Do not use dark circles or any negative cue at light level.
 
 ### Medium / 中度，3 to 4 cues: 3 positive + at most 1 mild negative
 
-Examples: visible pores, a few stray strands, light falloff on one side + slightly wrinkled clothes 衣服轻微起皱.
-例子：可见毛孔、几根碎发、一侧光影衰减 + 衣服轻微起皱。
+Examples: visible pores, a hair texture cue that matches the hairstyle, light falloff on one side + slightly wrinkled clothes 衣服轻微起皱.
+例子：可见毛孔、跟发型匹配的发丝质感、一侧光影衰减 + 衣服轻微起皱。
 Benefits: clear realism, best balance, suitable for street, travel and daily life.
 Risks: person may look untidy if the negative cue is too strong; keep the negative cue mild.
 Use for: street, cafe, travel candid.
